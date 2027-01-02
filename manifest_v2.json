@@ -3,11 +3,11 @@
     "id": "979881190057",
     "restype": "watchface",
     "name": "Luce",
-    "description": "Luce 的橙色盘面上，两枚黑色小表盘一上一下，分别记录星期和步数。银色时针和分针从中央伸向外圈，细红秒针每秒走过一格。\n\n上方小盘的短针指向今天，对应的星期缩写也会亮起。下方小盘用指针和数字显示当天步数。走满 10,000 步，指针停在满刻度，数字继续累加。\n\n适用于小米手环 10 Pro。本版仅提供亮屏表盘。",
+    "description": "Luce 采用橙色盘面、银色时分针和红色秒针。上下两个黑色副盘分别显示星期和步数，步数指针最高指到两万步，数字继续显示实际步数。\n\n轻点表盘，时分针转开，副盘切换为数字时间、日期、最近一次心率和电量。再点一次或等约六秒即可回到指针模式，秒针照常走动。开启息屏显示后，黑底上保留青绿色时分针和刻度，唤醒时播放扫针动画。",
     "preview": [
-      "media/preview-01-luce.jpg",
-      "media/preview-02-weekday.jpg",
-      "media/preview-03-steps.jpg"
+      "media/preview-01-dials.jpg",
+      "media/preview-02-readout.jpg",
+      "media/preview-03-aod.jpg"
     ],
     "icon": "media/icon.png",
     "cover": "media/cover.jpg",
@@ -21,9 +21,26 @@
   "links": [],
   "downloads": {
     "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/luce-0.2.3.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "修补细节，重构小组件，增加特效"
+        }
+      ]
+    },
+    "xmb9p": {
       "version": "0.10.0",
-      "file_name": "downloads/luce-0.1.0.face",
-      "versionCode": 2560
+      "file_name": "downloads/luce-0.2.3-xmb9p.face",
+      "versionCode": 2560,
+      "updatelogs": [
+        {
+          "version": "0.10.0",
+          "content": "新增小米手环9Pro版本"
+        }
+      ]
     }
   },
   "ext": {}
